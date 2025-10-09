@@ -67,4 +67,7 @@ Author
 
 Harish R
 B.Tech – Artificial Intelligence & Data Science
+
 harishraja704@gmail.com
+ Local URL: http://localhost:8501
+ Network URL: http://10.74.115.10:8501
